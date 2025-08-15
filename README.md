@@ -1,0 +1,2 @@
+# Tigrigna-dictionary-
+Tigrigna
